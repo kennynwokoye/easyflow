@@ -4,9 +4,11 @@
 
 Hold a key, talk, let go. The finished text is at your cursor, in whatever app you are using.
 
-EazyyFlow is a free replacement for Wispr Flow. Speech is recognized on your own computer with [TinyASR](https://github.com/dkaraush/tinyasr) from Telegram. After the languages you choose have been downloaded once, it works without internet, has no account, and never sends what you say anywhere. Up to version 0.2.0 it was called EasyFlow.
+EazyyFlow is a free replacement for Wispr Flow. Speech is recognized on your own computer or phone with [TinyASR](https://github.com/dkaraush/tinyasr) from Telegram. After the languages you choose have been downloaded once, it works without internet, has no account, and never sends what you say anywhere. Up to version 0.2.0 it was called EasyFlow.
 
 **[Download for Windows 10 and 11](https://github.com/kennynwokoye/eazyyflow/releases/latest/download/EazyyFlow-Setup.exe)** · [Install guide](https://github.com/kennynwokoye/eazyyflow/releases/latest/download/How-to-install-EazyyFlow.pdf)
+
+**[Download for Android 8 and newer](https://github.com/kennynwokoye/eazyyflow/releases/download/android-app/EazyyFlow.apk)** · [How it works there](#on-android)
 
 You say
 
@@ -61,6 +63,20 @@ Names are found by their capital letter, so the first way does not help in langu
 ### Recordings
 
 Drop a voice message, a lecture or a video into the window, and its text appears on the Recordings page. It reads MP3, M4A, AAC, WAV, FLAC, OGG, Opus, AIFF, CAF, MP4, MOV, MKV and WebM. On a laptop, ten minutes of speech took half a minute. Hesitations are left out and the text gets paragraphs; what was said is not changed otherwise. While you dictate, the recording waits.
+
+## On Android
+
+The key floats over the keyboard in every app. Hold it while you talk, or tap it to talk without holding. The history, the dictionary, snippets, cleanup and languages are as on Windows, and a voice message can be shared with EazyyFlow to get its text.
+
+The Android app also gets used to your words:
+
+- **Names you correct** are remembered from then on.
+- **Names you say often** are picked up when they are in no English dictionary and you have said them in three dictations on two days. They show as *Picked up* on the Dictionary page.
+- **Changes you keep making** by hand are offered: after three times, EazyyFlow asks whether to make them for you.
+
+This is counted on the phone, next to the history, and is gone when you delete the history. It is about words, not about your voice or your accent.
+
+**To install it**, open the downloaded file and let your browser or file app install it when Android asks. The app then shows what else it needs. On Samsung phones, *Auto Blocker* in the settings may have to be turned off for the installation. New versions are downloaded by themselves, and EazyyFlow asks before it installs one.
 
 ## Privacy
 
